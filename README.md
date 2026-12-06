@@ -10,12 +10,6 @@ No separate panel and no replacement list — the features live on the shipped s
 dsh plugin --profile web add github:zhxs502/dsh-session-manager
 ```
 
-Or use the prebuilt tarball from the release (no source clone):
-
-```bash
-dsh plugin --profile web add https://github.com/zhxs502/dsh-session-manager/releases/download/v1.0.2/dsh-session-manager-1.0.2.tgz
-```
-
 Reload the page afterwards. Host-side changes need a dsh restart.
 
 ## Usage

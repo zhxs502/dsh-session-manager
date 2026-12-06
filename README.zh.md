@@ -10,12 +10,6 @@
 dsh plugin --profile web add github:zhxs502/dsh-session-manager
 ```
 
-或者用 Release 里的预构建 tgz（不需要联网到 GitHub 拉源码仓库）：
-
-```bash
-dsh plugin --profile web add https://github.com/zhxs502/dsh-session-manager/releases/download/v1.0.2/dsh-session-manager-1.0.2.tgz
-```
-
 装完刷新页面就能看到；Host 那半边的改动要重启 dsh 才生效。
 
 ## 用

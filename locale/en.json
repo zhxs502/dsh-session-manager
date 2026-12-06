@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session manager",
+    "description": "The sidebar's Session manager row opens one table listing every conversation, including those past the sidebar's five-row fold and those already archived. Search by title or session id, filter by Active / Archived / All, tick rows or select all, then archive, unarchive, or delete the conversation log from disk. Deleting needs a second click and cannot be undone. A running conversation cannot be deleted. After deleting, use Refresh at the top right so the list matches the disk again. The plugin serves one JSON route on the loopback address only; nothing leaves this machine. Disabling the plugin removes the entry and the panel and leaves existing archive state untouched.",
+    "detail": "docs/DETAIL.md"
+  }
+}

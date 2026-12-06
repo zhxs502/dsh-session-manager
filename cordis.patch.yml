@@ -1,0 +1,5 @@
+- insert:
+    - id: session-manager
+      name: 'dsh-session-manager'
+      config:
+        maxBatch: 200
